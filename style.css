@@ -1,0 +1,279 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: white;
+}
+.secone{
+    height: 120vh;
+    background-image: url(blue_bg.png);
+    background-repeat: no-repeat;
+    background-size: auto;
+}
+.links{
+    padding: 0px 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    color: black;
+}
+.secone1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.secone2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.login{
+    width: 100px;
+    height: 30px;
+    color: black;
+    background-color: white;
+    border: white solid;
+    border-radius: 30px;
+    align-items: center;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+
+
+.landing{
+    width: 700px;
+    height: 600px;
+    position: relative;
+    z-index: 0;
+}
+.Mask{
+    width: 300px;
+    position: absolute;
+    z-index: 1;
+    right: 200px;
+}
+.clouds{
+    width: 320px;
+    height: 40p0x;
+    position: absolute;
+    z-index: 3;
+    top: 670px;
+    right: 200px;
+}
+.waves{
+    width: auto;
+    position: absolute;
+    z-index: 2;
+    top: 670px;
+    right: 300px;
+}
+.secone11{
+    margin: 150px 0px 20px 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.secone22{
+    width: 700px;
+    height: 500px;
+    display: flex;
+}
+.secone33{
+    margin: 0px 40px;
+    padding: 30px;
+    width: 700px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.sect2{
+    height: 100vh;
+}
+.line{
+    margin: 0px 0px 0px 200px;
+    width: 80%;
+    position: absolute;
+    z-index: 0;
+}
+.why1 {
+    position: relative;
+    z-index: -1;
+    width: 250px;
+    height: 250px;
+}
+
+.why {
+    position: absolute;
+    top: 50%; 
+    left: 40%; 
+    transform: translate(-50%, -50%); 
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    text-align: center; 
+}
+.why h5 {
+    font-size: 15px;
+    color: white;
+    margin: 0px;
+    padding: 0px;
+}
+
+.why h1 {
+    font-size: 30px;
+    color: white;
+    margin: 0px;
+    padding: 0px;
+}
+.pic0 {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    gap: 200px;
+    padding: 10px;
+}
+
+.pic1 {
+    margin: 0;
+    padding: 0;
+}
+.pic2{
+    width: 400px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.pic3{
+    margin-top: 600px;
+    width: 400px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   
+
+}
+.sect22{
+    margin: 200px 0px;
+    display: flex;
+    flex-direction:row ;
+    justify-content: space-around;
+
+}
+
+
+
+
+
+
+
+
+.sec3{
+    margin: 250px 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.sec33{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.sec333{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    h2{
+        font-size: 40px;
+    }
+    p{
+        font-size: 20px;
+    }
+}
+
+
+
+
+
+
+
+.sec4{
+    background-image: url(fainal.png);
+    background-size: 110%;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.sec41{
+    margin-top: 350px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.sec42{
+    width: 100px;
+    margin: 20px 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between; 
+}
+.sec44{
+    margin: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    width: 300px;
+    height: 200px;
+}
+.sec43{
+    margin: 0px 0px;
+    padding: 0px 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+.bot1{
+    width: 100px;
+    height: 50px;
+    background-color: white;
+    border: white solid;
+    border-radius: 10%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.bot2{
+    width: 100px;
+    height: 50px;
+    background-color: white;
+    border: white solid;
+    border-radius: 10%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
